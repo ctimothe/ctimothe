@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&center=true&width=500&x=10&lines=Elshod+Karimov%3B+Full-Stack+Developer" />
 </h1>
 <p align="center" style="font-size: 0.9em;">
-  &nbsp;<b><i>FULL-STACK DEVELOPER</i></b>
+  &nbsp;<b><I>SOFTWARE ENGINEER</i></b>
   &nbsp;|&nbsp;
   <b><i>AI PRODUCTS</i></b>
   &nbsp;|&nbsp;
